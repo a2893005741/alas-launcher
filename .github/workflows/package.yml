@@ -24,8 +24,6 @@ on:
       - 'Info.plist'
     tags:
       - '*'
-  schedule:
-    - cron: "17 */6 * * *"
   repository_dispatch:
     types: [runtime-components]
   workflow_dispatch:
